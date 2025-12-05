@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <link rel="stylesheet" href="./assets/fonts/feather/feather.css">
+  <link rel="stylesheet" href="./assets/css/theme.css">
+  <link rel="stylesheet" href="./assets/css/site.css">
+  <title>Create Account | ACME Fashion House</title>
+</head>
+<body>
+  <!-- Skip to main content link -->
+  <a href="#main-content" class="skip-link">Skip to Main Content</a>
+  
+  <div class="navbar navbar-topbar navbar-expand-xl navbar-light bg-light">
+    <div class="container">
+      <!-- Promo -->
+      <div class="mr-xl-8">
+        <i class="fe fe-truck mr-2" aria-hidden="true"></i> 
+        <span class="heading-xxxs">Free shipping worldwide</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="navbar navbar-expand-lg navbar-light bg-white">
+    <div class="container">
+      <!-- Brand -->
+      <a class="navbar-brand" href="#">
+        <img src="./assets/img/site/logo.png" width="209" height="81" alt="ACME Fashion House - Return to homepage">
+      </a>
+
+      <!-- Collapse -->
+      <div class="collapse navbar-collapse" id="navbarCollapse">
+        <!-- Nav -->
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Catalog</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Shop</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Pages</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Blog</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Docs</a>
+          </li>
+        </ul>
+
+        <!-- User actions -->
+        <ul class="navbar-nav flex-row">
+          <li class="nav-item">
+            <a class="nav-link" href="#" aria-label="Search products">
+              <i class="fe fe-search" aria-hidden="true"></i>
+            </a>
+          </li>
+          <li class="nav-item ml-lg-n4">
+            <a class="nav-link" href="#" aria-label="My account">
+              <i class="fe fe-user" aria-hidden="true"></i>
+            </a>
+          </li>
+          <li class="nav-item ml-lg-n4">
+            <a class="nav-link" href="#" aria-label="My wishlist">
+              <i class="fe fe-heart" aria-hidden="true"></i>
+            </a>
+          </li>
+          <li class="nav-item ml-lg-n4">
+            <a class="nav-link" href="#" aria-label="Shopping cart - 2 items">
+              <span data-cart-items="2">
+                <i class="fe fe-shopping-cart" aria-hidden="true"></i>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <!-- PROMO -->
+  <div class="py-3 bg-dark bg-pattern mb-4 promo" aria-label="Special offer">
+    <div class="container">
+      <div class="row">
+        <div class="col-12">
+          <div class="text-center text-white">
+            <span class="heading-xxs letter-spacing-xl">
+              ⚡️ Go back to work confident and celebrate 2020 in style ⚡️
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- CREATE ACCOUNT FORM -->
+    <div class="pt-7">
+      <div class="container">
+        <div class="row pb-7 border-bottom">
+          <div class="col-12 col-md-6 col-lg-8">
+            <h1 class="contactus">Create Account</h1>
+            <p class="text-body">
+              Become an ACME privilege member and get access to exclusive early season fashion
+            </p>
+
+            <form class="border p-4" aria-labelledby="form-heading">
+              <h2 id="form-heading" class="sr-only">Account Registration Form</h2>
+              
+              <!-- Title field -->
+              <div class="form-group">
+                <label for="title" class="required">
+                  Title <span class="required-indicator">*</span>
+                  <span class="sr-only">Required field</span>
+                </label>
+                <select class="custom-select" id="title" name="title" required aria-required="true">
+                  <option value="">Please select your title</option>
+                  <option value="Mr">Mr</option>
+                  <option value="Mrs">Mrs</option>
+                  <option value="Miss">Miss</option>
+                  <option value="Ms">Ms</option>
+                  <option value="Mx">Mx</option>
+                  <option value="Dr">Dr</option>
+                  <option value="Lord">Lord</option>
+                  <option value="Lady">Lady</option>
+                  <option value="Sir">Sir</option>
+                  <option value="Dame">Dame</option>
+                </select>
+                <div class="invalid-feedback">Please select your title.</div>
+              </div>
+
+              <!-- First Name field -->
+              <div class="form-group">
+                <label for="first" class="required">
+                  First Name <span class="required-indicator">*</span>
+                  <span class="sr-only">Required field</span>
+                </label>
+                <input type="text" id="first" class="form-control" name="firstName" autocomplete="given-name" required aria-required="true">
+                <div class="invalid-feedback">Please enter your first name.</div>
+              </div>
+
+              <!-- Last Name field -->
+              <div class="form-group">
+                <label for="last" class="required">
+                  Last Name <span class="required-indicator">*</span>
+                  <span class="sr-only">Required field</span>
+                </label>
+                <input type="text" id="last" class="form-control" name="lastName" autocomplete="family-name" maxlength="40" required aria-required="true">
+                <div class="invalid-feedback">Please enter your last name.</div>
+              </div>
+
+              <!-- Email Address field -->
+              <div class="form-group">
+                <label for="email" class="required">
+                  Email Address <span class="required-indicator">*</span>
+                  <span class="sr-only">Required field</span>
+                </label>
+                <input type="email" id="email" class="form-control" name="email" autocomplete="email" required aria-required="true">
+                <div class="invalid-feedback">Please enter a valid email address.</div>
+              </div>
+
+              <!-- Newsletter checkbox (NOT required) -->
+              <div class="form-group">
+                <div class="custom-control custom-checkbox">
+                  <input type="checkbox" id="signup" class="custom-control-input" name="newsletter">
+                  <label class="custom-control-label signup" for="signup">
+                    Signup to our newsletter
+                  </label>
+                </div>
+              </div>
+
+              <!-- Shipping options grouped with fieldset -->
+              <fieldset class="form-group shipping-options" aria-labelledby="shipping-heading">
+                <legend id="shipping-heading" class="h6 mb-3">
+                  Please indicate your shipping option preferences by selecting the relevant option
+                </legend>
+                
+                <div class="custom-control custom-radio mb-2">
+                  <input type="radio" id="customRadio1" name="shippingOption" class="custom-control-input" value="standard">
+                  <label class="custom-control-label" for="customRadio1">
+                    Standard 10 to 14 days
+                  </label>
+                </div>
+                
+                <div class="custom-control custom-radio mb-2">
+                  <input type="radio" id="customRadio2" name="shippingOption" class="custom-control-input" value="priority">
+                  <label class="custom-control-label" for="customRadio2">
+                    Priority 7 to 10 days
+                  </label>
+                </div>
+                
+                <div class="custom-control custom-radio">
+                  <input type="radio" id="customRadio3" name="shippingOption" class="custom-control-input" value="express">
+                  <label class="custom-control-label" for="customRadio3">
+                    3 working days
+                  </label>
+                </div>
+              </fieldset>
+
+              <!-- Terms and conditions -->
+              <div class="form-group">
+                <p class="text-body">
+                  By creating an account, you acknowledge that you're aware that your personal data will be used in line with our <a href="#" class="text-primary">Privacy Policy</a>. View our <a href="#" class="text-primary">Customer Data Promise</a> for more information.
+                </p>
+                <p class="text-body">
+                  You are also agreeing to cookies being used in line with our <a href="#" class="text-primary">Cookie Policy</a>. Details on how to disable cookies are set out in the same policy.
+                </p>
+              </div>
+
+              <!-- Submit button -->
+              <button type="submit" class="btn btn-primary">Create Account</button>
+              
+              <!-- Required fields note -->
+              <p class="mt-3 mb-0 text-muted small">
+                <span class="required-indicator">*</span> indicates required field
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark bg-cover footer">
+    <div class="py-12 border-bottom border-gray-700">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-12 col-md-10 col-lg-8 col-xl-6">
+            <h2 class="h5 mb-7 text-center text-white">Want the latest style ideas and fashion advice in your inbox?</h2>
+            
+            <!-- Newsletter subscription form -->
+            <form class="mb-11" aria-label="Newsletter subscription">
+              <div class="form-row align-items-start">
+                <div class="col">
+                  <label for="newsletter-email" class="sr-only">Email address</label>
+                  <input type="email" id="newsletter-email" class="form-control form-control-gray-700 form-control-lg" 
+                         placeholder="Enter Email *" required>
+                </div>
+                <div class="col-auto">
+                  <button type="submit" class="btn btn-gray-500 btn-lg">Subscribe</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+        
+        <div class="row">
+          <div class="col-12 col-md-3">
+            <img src="./assets/img/site/logobw.png" width="205" height="81" alt="ACME Fashion House">
+          </div>
+          
+          <!-- Footer navigation -->
+          <div class="col-6 col-sm">
+            <h3 class="heading-xxs mb-4 text-white">Support</h3>
+            <ul class="list-unstyled">
+              <li><a class="text-white" href="#">Contact Us</a></li>
+              <li><a class="text-white" href="#">FAQs</a></li>
+              <li><a class="text-white" href="#">Size Guide</a></li>
+              <li><a class="text-white" href="#">Shipping & Returns</a></li>
+            </ul>
+          </div>
+          
+          <div class="col-6 col-sm">
+            <h3 class="heading-xxs mb-4 text-white">Shop</h3>
+            <ul class="list-unstyled">
+              <li><a class="text-white" href="#">Men's Shopping</a></li>
+              <li><a class="text-white" href="#">Women's Shopping</a></li>
+              <li><a class="text-white" href="#">Kids' Shopping</a></li>
+              <li><a class="text-white" href="#">Discounts</a></li>
+            </ul>
+          </div>
+          
+          <div class="col-6 col-sm">
+            <h3 class="heading-xxs mb-4 text-white">Company</h3>
+            <ul class="list-unstyled">
+              <li><a class="text-white" href="#">How we work</a></li>
+              <li><a class="text-white" href="#">Achievements</a></li>
+              <li><a class="text-white" href="#">Our Mission</a></li>
+              <li><a class="text-white" href="#">Meet the Team</a></li>
+              <li><a class="text-white" href="#">Web accessibility policy</a></li>
+            </ul>
+          </div>
+          
+          <div class="col-6 col-sm">
+            <h3 class="heading-xxs mb-4 text-white">Contact</h3>
+            <ul class="list-unstyled">
+              <li><a class="text-white" href="#">Contact Us</a></li>
+              <li><a class="text-white" href="#">Become a Dealer</a></li>
+              <li><a class="text-white" href="tel:+611234567890">+61 1234 567890</a></li>
+              <li><a class="text-white" href="mailto:hello@canaxess.com.au">hello@canaxess.com.au</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="py-6">
+      <div class="container">
+        <div class="row">
+          <div class="col-auto">
+            <!-- Payment methods -->
+            <span class="sr-only">Accepted payment methods:</span>
+            <img class="footer-payment" src="./assets/img/payment/mastercard.svg" alt="Mastercard">
+            <img class="footer-payment" src="./assets/img/payment/visa.svg" alt="Visa">
+            <img class="footer-payment" src="./assets/img/payment/amex.svg" alt="American Express">
+            <img class="footer-payment" src="./assets/img/payment/paypal.svg" alt="PayPal">
+            <img class="footer-payment" src="./assets/img/payment/maestro.svg" alt="Maestro">
+            <img class="footer-payment" src="./assets/img/payment/klarna.svg" alt="Klarna">
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <style>
+    /* Skip link styling */
+    .skip-link {
+      position: absolute;
+      top: -40px;
+      left: 0;
+      background: #000;
+      color: white;
+      padding: 8px;
+      z-index: 100;
+      text-decoration: none;
+    }
+    
+    .skip-link:focus {
+      top: 0;
+    }
+    
+    /* Required field styling */
+    .required-indicator {
+      color: #dc3545;
+    }
+    
+    /* Fieldset styling */
+    fieldset {
+      border: 1px solid #dee2e6;
+      border-radius: 0.25rem;
+      padding: 1rem;
+      margin: 1.5rem 0;
+    }
+    
+    legend {
+      font-weight: 600;
+      font-size: 1rem;
+      width: auto;
+      padding: 0 0.5rem;
+      margin-bottom: 0;
+    }
+    
+    /* Color contrast fixes */
+    .text-body {
+      color: #212529 !important;
+    }
+    
+    .text-white {
+      color: #ffffff !important;
+      opacity: 0.9;
+    }
+    
+    .text-white:hover {
+      opacity: 1;
+      text-decoration: underline;
+    }
+    
+    /* Form validation */
+    .form-control:invalid,
+    .custom-select:invalid {
+      border-color: #dc3545;
+    }
+    
+    .invalid-feedback {
+      display: none;
+      color: #dc3545;
+      font-size: 0.875rem;
+      margin-top: 0.25rem;
+    }
+    
+    .form-control:invalid ~ .invalid-feedback,
+    .custom-select:invalid ~ .invalid-feedback {
+      display: block;
+    }
+    
+    /* Screen reader only */
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+    
+    /* Form focus styles */
+    .form-control:focus,
+    .custom-select:focus,
+    .custom-control-input:focus ~ .custom-control-label::before {
+      box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+    }
+    
+    /* Link focus styles */
+    a:focus {
+      outline: 2px solid #007bff;
+      outline-offset: 2px;
+    }
+    
+    /* Button focus styles */
+    .btn:focus {
+      box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.5);
+    }
+  </style>
+  
+  <script>
+    // Basic form validation
+    document.addEventListener('DOMContentLoaded', function() {
+      const form = document.querySelector('form');
+      
+      if (form) {
+        form.addEventListener('submit', function(event) {
+          let valid = true;
+          
+          // Check required fields
+          const requiredFields = form.querySelectorAll('[required]');
+          requiredFields.forEach(function(field) {
+            if (!field.value.trim()) {
+              valid = false;
+              field.classList.add('is-invalid');
+            } else {
+              field.classList.remove('is-invalid');
+            }
+          });
+          
+          // Check email format
+          const emailField = document.getElementById('email');
+          if (emailField && emailField.value.trim()) {
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailPattern.test(emailField.value)) {
+              valid = false;
+              emailField.classList.add('is-invalid');
+            }
+          }
+          
+          if (!valid) {
+            event.preventDefault();
+            // Focus on first invalid field
+            const firstInvalid = form.querySelector('.is-invalid');
+            if (firstInvalid) {
+              firstInvalid.focus();
+            }
+          }
+        });
+        
+        // Real-time validation
+        const fields = form.querySelectorAll('input, select');
+        fields.forEach(function(field) {
+          field.addEventListener('blur', function() {
+            if (this.hasAttribute('required') && !this.value.trim()) {
+              this.classList.add('is-invalid');
+            } else {
+              this.classList.remove('is-invalid');
+            }
+          });
+        });
+      }
+    });
+  </script>
+</body>
+</html>
